@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm ci",
+  "framework": "none",
+  "env": {
+    "VITE_API_URL": "https://your-backend.example.com"
+  }
+}

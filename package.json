@@ -1,0 +1,42 @@
+{
+  "name": "playroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern React + TypeScript + Socket.IO real-time gaming and chat platform",
+  "workspaces": ["server"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run client\"",
+    "client": "vite --host",
+    "build": "tsc -p tsconfig.server.build.json && echo '<html><body>Backend running</body></html>' > dist/index.html",
+    "typecheck": "tsc --noEmit",
+    "start:server": "npm run start --workspace server",
+    "test": "jest",
+    "lint": "eslint . --ext ts,tsx"
+  },
+  "dependencies": {
+    "hls.js": "^1.6.15",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "socket.io-client": "^4.6.1",
+    "webtorrent": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/webtorrent": "^0.110.1",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.14",
+    "concurrently": "^8.0.1",
+    "eslint": "^8.42.0",
+    "jest": "^29.5.0",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.3.2",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.4",
+    "vite": "^4.3.9"
+  }
+}
